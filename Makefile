@@ -2,7 +2,7 @@ BUILD_DIR=$(abspath build)
 SRC_DIR=$(abspath src)
 
 CXX=g++
-CXXFLAGS=-Wall -Wextra -std=c++20 -pedantic -g -I$(SRC_DIR) -O2 # -Werror
+CXXFLAGS=-Wall -Wextra -std=c++2a -pedantic -g -I$(SRC_DIR) -O2 # -Werror
 CXXLIBS=
 
 SRC=$(wildcard $(SRC_DIR)/*.cpp)
